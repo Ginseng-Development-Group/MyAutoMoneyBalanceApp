@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using these metadata."
+title: "My Auto Money Balance App"
+type: software
+version: "0.1.0"
+date-released: "2026-07-01"
+license: MIT
+authors:
+  - family-names: "Ibarra Facio"
+    given-names: "Pedro Antonio"
+  - family-names: "Benavides Ortega"
+    given-names: "Jose Antonio"
+  - family-names: "Puga"
+    given-names: "Diego Alejandro"
